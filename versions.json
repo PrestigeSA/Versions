@@ -12,8 +12,8 @@
         "notes": "Search resume, blast shell and charge fixes"
     },
     "pixel-utils": {
-        "version": "1.4.1",
-        "notes": "Added compatibility for dc_banking"
+        "version": "1.4.2",
+        "notes": "ox_target items/groups filters"
     },
     "pixel-flashlights": {
         "version": "1.0.0",
