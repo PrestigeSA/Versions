@@ -12,8 +12,8 @@
         "notes": "Wall-mounted ATMs can no longer be pushed out of the wall or snap back into place after a robbery was started on them"
     },
     "pixel-utils": {
-        "version": "1.4.2",
-        "notes": "ox_target items/groups filters"
+        "version": "1.4.3",
+        "notes": "Qbox and QBCore: money can't be taken from an account that doesn't have enough. Needed for pixel-atms 1.1.8."
     },
     "pixel-flashlights": {
         "version": "1.0.1",
